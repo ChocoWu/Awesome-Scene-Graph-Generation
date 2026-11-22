@@ -817,7 +817,7 @@ Compared with 2D scene graph Generation, the input of 3D SGG is point cloud.
 
 
 + [**Open-Vocabulary Functional 3D Scene Graphs for Real-World Indoor Spaces**](https://arxiv.org/pdf/2503.19199)  [![Paper](https://img.shields.io/badge/CVPR25-8A2BE2)]()  [![Project_Page](https://img.shields.io/badge/Project_Page-00CED1)](https://openfungraph.github.io/)
-
+  <details><summary>Functional 3D Scene Graph</summary>OpenFunGraph [18] first defines functional 3D scene graphs as open-vocabulary graph structures composed of objects, interaction elements, and functional relations, and constructs them from posed RGB-D sequences using VLMs and LLMs</details>
 
 
 
@@ -1060,7 +1060,11 @@ Compared with 2D scene graph Generation, the input of 3D SGG is point cloud.
 
 ## 2D/Video Scene Visual Reasoning
 
++ [**Response-G1: Explicit Scene Graph Modeling for Proactive Streaming Video Understanding**](https://aclanthology.org/2026.acl-long.2042.pdf)  [![Paper](https://img.shields.io/badge/ACL26-191970)]()  [![Star](https://img.shields.io/github/stars/PolyX-Research/Response-G1.svg?style=social&label=Star)](https://github.com/PolyX-Research/Response-G1)
+ 
 + [**SceneAlign: Aligning Multimodal Reasoning to Scene Graphs in Complex Visual Scenes**](https://aclanthology.org/2026.acl-long.779.pdf) [![Paper](https://img.shields.io/badge/ACL26-191970)]()
+
++ [**Plan-and-Verify Video Reward Reasoning with Spatio-Temporal Scene Graph Grounding**](https://aclanthology.org/2026.emnlp-main.2257.pdf)  [![Paper](https://img.shields.io/badge/EMNLP26-191970)]()
 
 + [**CinematicVQA: Benchmarking Film-Grammar Reasoning in Large Vision-Language Models**](https://arxiv.org/pdf/2609.28813)  [![Paper](https://img.shields.io/badge/arXiv26-b22222)]()
   <details><summary>Cinematic Scene Graph (CSG)</summary>, a structured representation that links filming techniques to their perceptual effects and narrative functions.</details>
@@ -1140,6 +1144,8 @@ textual features from vision-language models to visual conceptual understanding.
 
 
 ## 3D Scene Visual Reasoning
+
++ [**CAPruner: Conceptual-Adjacent Scene Graph Pruner for Enhancing 3D Spatial Reasoning of Large Language Models**](https://arxiv.org/pdf/2606.07529) [![Paper](https://img.shields.io/badge/ACL26-191970)]() [![Star](https://img.shields.io/github/stars/fz-zsl/CAPruner.svg?style=social&label=Star)](https://github.com/fz-zsl/CAPruner)
 
 + [**Yggdrasil: a Layer-First 3D Scene Graph for Real-Time Querying**](https://arxiv.org/pdf/2609.38640) [![Paper](https://img.shields.io/badge/arXiv26-b22222)]() 
   <details><summary>A 3D scene graph designed to be efficient for both generation and consumption</summary>a DAG of layers, each an isolated graph, with nesting relations connecting nodes across layers that share an edge in the DAG. A typed query interface answers semantic and spatial queries against this store in place, with no intermediate conversion</details>
@@ -1323,6 +1329,10 @@ dataset Visual Genome (VG), from which semantic triplets follow real-world distr
 
 ## Dynamic Environment Guidance
 
++ [**Articulated 3D Scene Graphs for Open-World Mobile Manipulation**](https://openreview.net/pdf?id=FKKr8jKS29) [![Paper](https://img.shields.io/badge/CoRL26-b22222)]()  [![Project_Page](https://img.shields.io/badge/Project_Page-00CED1)]([real-stanford/semantic-abstraction](https://momasg.cs.uni-freiburg.de/))
+
++ [**Functional-SLAM: Interaction-Aware Mapping with Online Functional Scene Graphs**](https://openreview.net/pdf?id=9gWuAC6Oum) [![Paper](https://img.shields.io/badge/CoRL26-b22222)]() [![Star](https://img.shields.io/github/stars/Hbelief1998/Functional-SLAM-CoRL_2026.svg?style=social&label=Star)](https://github.com/Hbelief1998/Functional-SLAM-CoRL_2026)
+
 + [**MSGNav: Unleashing the Power of Multi-modal 3D Scene Graph for Zero-Shot Embodied Navigation**](https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_MSGNav_Unleashing_the_Power_of_Multi-modal_3D_Scene_Graph_for_CVPR_2026_paper.pdf) [![Paper](https://img.shields.io/badge/CVPR26-8A2BE2)]() [![Star](https://img.shields.io/github/stars/ylwhxht/MSGNav.svg?style=social&label=Star)](https://github.com/ylwhxht/MSGNav)
 
 
@@ -1497,6 +1507,9 @@ a scene and accommodate them with proper places.</details>
 
 
 ## Survey
++ [**A Survey of Neurosymbolic Visual Reasoning with Scene Graphs and Common Sense Knowledge**](https://journals.sagepub.com/doi/10.3233/NAI-240719)
+
++ [**3-D Scene Graphs in Robotics: A Unified Representation Bridging Geometry, Semantics, and Action**](https://ieeexplore.ieee.org/document/11680567)
 
 + [**3D Scene Graphs: Open Challenges and Future Directions**](https://arxiv.org/pdf/2606.19383)
 
