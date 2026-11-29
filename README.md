@@ -311,6 +311,8 @@ There are three subtasks:
 
 ### LLM-based 
 
++ [**Reasoning-Aware Relational Representation Learning for Open-Vocabulary Scene Graph Generation**](https://arxiv.org/pdf/2611.13496v1)  [![Paper](https://img.shields.io/badge/NIPS26-CD5C5C)]()  [![Star](https://img.shields.io/github/stars/dibur03/RaRe.svg?style=social&label=Star)](https://github.com/dibur03/RaRe)  [![Project_Page](https://img.shields.io/badge/Project_Page-00CED1)](https://artanic30.github.io/project_pages/RaRe/)
+
 + [**SGG-R3: From Next-Token Prediction to End-to-End Unbiased Scene Graph Generation**](https://arxiv.org/pdf/2603.07961)  [![Paper](https://img.shields.io/badge/arXiv26-b22222)]() 
   <details><summary>R1-based model</summary> a structured reasoning framework that integrates task-specific chain-of-thought (CoT)-guided supervised fine-tuning (SFT) and reinforcement learning (RL) with group sequence policy optimization (GSPO), designed to engage in three sequential stages to achieve endto-end unbiased scene graph generation. During the SFT phase, we propose a relation augmentation strategy by leveraging an MLLM and refined via embedding similarity filtering to alleviate relation sparsity. Subsequently, a stage-aligned reward scheme optimizes the procedural reasoning during RL. Specifically, we propose a novel dual-granularity reward which integrates fine-grained and coarse-grained relation rewards, simultaneously mitigating the long-tail issue via frequency-based adaptive weighting of predicates and improving relation coverage through semantic clustering.</details>
 
@@ -650,6 +652,8 @@ Spatio-Temporal (Video) Scene Graph Generation, a.k.a, dynamic scene graph gener
 
 ### LLM-based 
 
++ [**A Closer Look at Dynamic Scene Graph Generation In the Era of Multimodal Large Language Models**](https://arxiv.org/pdf/2503.15846) [![Paper](https://img.shields.io/badge/NIPS26-CD5C5C)]()
+
 + [**SceneGraphVLM: Dynamic Scene Graph Generation from Video with Vision-Language Models**](https://arxiv.org/pdf/2605.13667) [![Paper](https://img.shields.io/badge/arXiv26-b22222)]()  [![Star](https://img.shields.io/github/stars/markus0440/SceneGraphVLM.svg?style=social&label=Star)](https://github.com/markus0440/SceneGraphVLM)
   <details><summary>R1-based method</summary>SceneGraphVLM serializes graphs in a token-efficient TOON format and trains the model in two stages: supervised fine-tuning followed by reinforcement learning with hallucination-aware rewards that balance relation coverage and precision while penalizing unsupported objects and relations. For videos, the model can optionally condition each frame on the previously generated graph, providing lightweight short-term context without tracking or post-processing.</details>
 
@@ -776,8 +780,9 @@ Spatio-Temporal (Video) Scene Graph Generation, a.k.a, dynamic scene graph gener
 Given a 3D point cloud $P \in R^{N×3}$ consisting of $N$ points, we assume there is a set of class-agnostic instance masks $M = \{M_1, ..., M_K\}$ corresponding to $K$ entities in $P$, `3D Scene Graph Generation` aims to map the input 3D point cloud to a reliable semantically structured scene graph $G = \{O, R\}$. 
 Compared with 2D scene graph Generation, the input of 3D SGG is point cloud.
 
++ [**A Differentiable 3D Scene Graph Metric via Contextual Hellinger Triplet Geometry**](https://arxiv.org/abs/2610.17705) [![Paper](https://img.shields.io/badge/NIPS26-CD5C5C)]() 
 
-+ [**GraphWrit3R: End-to-End 3D Scene Graph Writing**](https://arxiv.org/pdf/2609.31595v1) [![Paper](https://img.shields.io/badge/arXiv26-b22222)]() [![Project_Page](https://img.shields.io/badge/Project_Page-00CED1)](https://graphwrit3r.insait.ai/)  [![Star](https://img.shields.io/github/stars/insait-institute/GraphWrit3R.svg?style=social&label=Star)](https://github.com/insait-institute/GraphWrit3R) 
++ [**GraphWrit3R: End-to-End 3D Scene Graph Writing**](https://arxiv.org/pdf/2609.31595v1) [![Paper](https://img.shields.io/badge/NIPS s26-b22222)]() [![Project_Page](https://img.shields.io/badge/Project_Page-CD5C5C)](https://graphwrit3r.insait.ai/)  [![Star](https://img.shields.io/github/stars/insait-institute/GraphWrit3R.svg?style=social&label=Star)](https://github.com/insait-institute/GraphWrit3R) 
   <details><summary>End-to-end scene graph prediction and Supports different 3D inputs.</summary>GraphWrit3R accepts point clouds, 3D Gaussian Splats, or both through a unified voxel-grid fusion design and directly generates complete 3D scene graphs as structured JSON scripts.<details>
 
 + [**TRACKGRAPH: Online Open-Vocabulary 3D Scene Graphs via Image-Space Tracking**](https://arxiv.org/pdf/2609.31005) [![Paper](https://img.shields.io/badge/arXiv26-b22222)]()
@@ -1060,6 +1065,12 @@ Compared with 2D scene graph Generation, the input of 3D SGG is point cloud.
 
 ## 2D/Video Scene Visual Reasoning
 
++ [**PhysGraphNet: Physical-State Scene Graphs via Latent Graph Reasoning and Counterfactual Supervision**]()   [![Paper](https://img.shields.io/badge/NIPS26-CD5C5C)]()
+
++ [**Learning to Evolve Scenes: Reasoning about Human Activities with Scene Graphs**](https://arxiv.org/abs/2607.02425)  [![Paper](https://img.shields.io/badge/NIPS26-CD5C5C)]()  [![Star](https://img.shields.io/github/stars/francescapistilli/sg-ego.svg?style=social&label=Star)](https://github.com/francescapistilli/sg-ego) [![Project_Page](https://img.shields.io/badge/Project_Page-00CED1)](https://francescapistilli.github.io/GLEN/)
+  <details><summary>Represent evolving scene with scene graph<summary></details>  
+
+
 + [**Response-G1: Explicit Scene Graph Modeling for Proactive Streaming Video Understanding**](https://aclanthology.org/2026.acl-long.2042.pdf)  [![Paper](https://img.shields.io/badge/ACL26-191970)]()  [![Star](https://img.shields.io/github/stars/PolyX-Research/Response-G1.svg?style=social&label=Star)](https://github.com/PolyX-Research/Response-G1)
  
 + [**SceneAlign: Aligning Multimodal Reasoning to Scene Graphs in Complex Visual Scenes**](https://aclanthology.org/2026.acl-long.779.pdf) [![Paper](https://img.shields.io/badge/ACL26-191970)]()
@@ -1144,6 +1155,12 @@ textual features from vision-language models to visual conceptual understanding.
 
 
 ## 3D Scene Visual Reasoning
+
+
++ [**CAIRN: Cross-Room 3D Scene Understanding with Topology-Aware Large Multimodal Models**](https://arxiv.org/abs/2607.06534)  [![Paper](https://img.shields.io/badge/NIPS26-CD5C5C)]()  [![Project_Page](https://img.shields.io/badge/Project_Page-00CED1)](https://oceansdepp.github.io/cairn_web/)
+
++ [**PhysGraph: A Physics-aware 3D Scene Graph for Perception and Reasoning
+**](https://arxiv.org/pdf/2606.08655)  [![Paper](https://img.shields.io/badge/arXiv26-b22222)]() 
 
 + [**CAPruner: Conceptual-Adjacent Scene Graph Pruner for Enhancing 3D Spatial Reasoning of Large Language Models**](https://arxiv.org/pdf/2606.07529) [![Paper](https://img.shields.io/badge/ACL26-191970)]() [![Star](https://img.shields.io/github/stars/fz-zsl/CAPruner.svg?style=social&label=Star)](https://github.com/fz-zsl/CAPruner)
 
@@ -1523,6 +1540,12 @@ a scene and accommodate them with proper places.</details>
 
 
 ## Insteresting Works
+
++ [**VLSplat: Vision-Language Guided Object-Centric 3D Gaussian Splatting via Scene Graph**](https://arxiv.org/pdf/2611.01939)
+
++ [**One World, Dual Timeline: Decoupled Spatio-Temporal Gaussian Scene Graph for 4D Cooperative Driving Reconstruction**](https://arxiv.org/pdf/2605.07910)
+
++ [**SCION: Scene Composition via Instanced Neural Primitives**](https://princeton-computational-imaging.github.io/SCION/)
 
 + [**An Information-Space Perspective to Scene Graph Sufficiency for Robotic Task Planning**](https://arxiv.org/pdf/2609.15587)
 
